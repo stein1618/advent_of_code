@@ -52,8 +52,8 @@ def main():
     total_points = 0
     for card in cards:
         card_number, card_points, card_matches = scratchcard_checker(card)
-        print(card_number)
-        print(card_matches)
+        #print(card_number)
+        #print(card_matches)
         if card_points > 0:
             total_points += card_points
             
@@ -69,7 +69,7 @@ def main():
             del(new_copies)
         del(card_number, card_points)
         
-        print(copy_status)
+        #print(copy_status)
 
     file.close()       
 
